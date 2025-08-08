@@ -1,0 +1,14 @@
+[
+    {
+        "title": "Hurricane Katrina Response",
+        "summary": "FEMA coordinated with military for evacuation...",
+        "region": "Louisiana",
+        "disaster_type": "Hurricane"
+    },
+    {
+        "title": "California Wildfires",
+        "summary": "FEMA deployed emergency medical teams...",
+        "region": "California",
+        "disaster_type": "Wildfire"
+    }
+]
